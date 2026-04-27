@@ -1,0 +1,33 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Playwright MCP session files
+.playwright-mcp/
+
+# Auth storage state (contains tokens)
+automation-tests/api/fixtures/storage/*.json
+automation-tests/web/fixtures/storage/*.json
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Claude Code local settings (contains machine-specific paths)
+.claude/settings.local.json
+
+# Local chat/session artifacts
+chat.txt
+checkout-overview-snapshot.md
+
+# IDE settings
+.vscode/
+
+# macOS
+.DS_Store

@@ -1,0 +1,3 @@
+# Auth state files are written at runtime by global.setup.ts.
+# They contain session cookies and localStorage — never commit them.
+*.json

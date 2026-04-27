@@ -1,0 +1,2 @@
+# Auth token files written by global.setup.ts — never commit these
+*.json

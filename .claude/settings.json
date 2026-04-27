@@ -1,0 +1,36 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
+    },
+    "playwright-test": {
+      "command": "npx",
+      "args": [
+        "playwright",
+        "run-test-mcp-server"
+      ]
+    },
+    "atlassian": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@atlassian/mcp-atlassian"
+      ],
+      "env": {
+        "JIRA_URL": "${JIRA_BASE_URL}",
+        "JIRA_USERNAME": "${ATLASSIAN_EMAIL}",
+        "JIRA_API_TOKEN": "${ATLASSIAN_TOKEN}"
+      }
+    }
+  },
+  "permissions": {
+    "allow": [
+      "Read(//Users/taweesak/Github_OmisePayments/**)",
+      "Bash(mkdir *)",
+      "Bash(find /Users/taweesak/Github_OmisePayments/**)"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "autonomous-qa",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test:api": "playwright test --config=automation-tests/api/playwright.config.ts",
+    "test:api:only": "playwright test --config=automation-tests/api/playwright.config.ts --project=api",
+    "test:api:contracts": "playwright test --config=automation-tests/api/playwright.config.ts --project=contracts",
+    "test:api:auth": "playwright test --config=automation-tests/api/playwright.config.ts tests/auth",
+    "test:web": "playwright test --config=automation-tests/web/playwright.config.ts",
+    "test:web:smoke": "playwright test --config=automation-tests/web/playwright.config.ts --grep @smoke",
+    "test:web:chrome": "playwright test --config=automation-tests/web/playwright.config.ts --project=web-chromium",
+    "test:web:firefox": "playwright test --config=automation-tests/web/playwright.config.ts --project=web-firefox",
+    "test:web:mobile": "playwright test --config=automation-tests/web/playwright.config.ts --project=web-mobile",
+    "test:web:rbac": "playwright test --config=automation-tests/web/playwright.config.ts --project=web-manager tests/rbac",
+    "test:web:auth": "playwright test --config=automation-tests/web/playwright.config.ts tests/auth",
+    "test:web:report": "playwright show-report playwright-report/web"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NussuQA/autonomous-qa.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NussuQA/autonomous-qa/issues"
+  },
+  "homepage": "https://github.com/NussuQA/autonomous-qa#readme",
+  "description": "",
+  "devDependencies": {
+    "@pact-foundation/pact": "^12.5.0",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.2",
+    "dotenv": "^16.4.5",
+    "msw": "^2.7.0",
+    "zod": "^3.23.8"
+  }
+}
