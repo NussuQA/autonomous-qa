@@ -26,6 +26,9 @@ automation-tests/web/fixtures/storage/*.json
 chat.txt
 checkout-overview-snapshot.md
 
+# Local user stories (kept only on disk, not in repo)
+user-stories/
+
 # IDE settings
 .vscode/
 
